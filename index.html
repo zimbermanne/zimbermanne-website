@@ -3,26 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zimbermanne Company Limited | Hardware, Plumbing & Building Contracts — Moshi</title>
+  <title>Zimbermanne Company Limited | Structural Hardware, Plumbing & Building Contracts</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg-dark: #18202A;
-      --bg-slate: #222B35;
-      --bg-light: #F8FAFC;
+      --bg-obsidian: #0F1216;
+      --bg-charcoal: #181D24;
+      --bg-surface: #1F252E;
+      --bg-light: #F7F7F5;
       --bg-white: #FFFFFF;
-      --accent: #F59E0B;
-      --accent-hover: #D97706;
+      --copper: #D49653;
+      --copper-light: #E8B87D;
+      --copper-dark: #B57938;
       --whatsapp: #16A34A;
       --whatsapp-hover: #15803D;
-      --text-main: #0F172A;
-      --text-muted: #475569;
-      --text-light: #E2E8F0;
-      --border: #E2E8F0;
-      --radius: 12px;
-      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      --text-dark: #111418;
+      --text-muted: #5A6270;
+      --text-light: #F1F5F9;
+      --text-dim: #9CA3AF;
+      --border-light: #E5E7EB;
+      --border-dark: rgba(255, 255, 255, 0.1);
+      --radius: 10px;
     }
 
     * {
@@ -37,26 +40,27 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      color: var(--text-main);
+      color: var(--text-dark);
       background-color: var(--bg-white);
       line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
     }
 
     .container {
       width: 100%;
       max-width: 1140px;
       margin: 0 auto;
-      padding: 0 20px;
+      padding: 0 24px;
     }
 
-    /* Navigation */
+    /* Minimalist Light Editorial Header (Matching Reference Top Bar) */
     header {
-      background: rgba(24, 32, 42, 0.96);
-      backdrop-filter: blur(8px);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
       position: sticky;
       top: 0;
       z-index: 100;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid var(--border-light);
     }
 
     .nav-inner {
@@ -68,450 +72,532 @@
 
     .brand {
       display: flex;
-      flex-direction: column;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
     }
 
-    .brand-name {
-      color: #FFFFFF;
-      font-weight: 800;
-      font-size: 1.15rem;
-      letter-spacing: 0.04em;
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, var(--copper-light), #2A2118 75%, #0F1216);
+      border: 1px solid rgba(212, 150, 83, 0.4);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
     }
 
-    .brand-sub {
-      color: var(--accent);
-      font-size: 0.72rem;
-      font-weight: 600;
+    .brand-name {
+      color: var(--text-dark);
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 0.18em;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
     }
 
     .nav-links {
       display: flex;
-      gap: 28px;
+      gap: 36px;
       list-style: none;
     }
 
     .nav-links a {
-      color: var(--text-light);
+      color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
       transition: color 0.2s;
     }
 
     .nav-links a:hover {
-      color: var(--accent);
+      color: var(--text-dark);
     }
 
     .nav-cta {
-      background: var(--accent);
-      color: #111827;
-      padding: 10px 18px;
-      border-radius: 8px;
+      color: var(--text-dark);
+      border: 1px solid #D1D5DB;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 0.76rem;
       font-weight: 700;
-      font-size: 0.88rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       text-decoration: none;
-      transition: background 0.2s;
+      transition: all 0.2s;
     }
 
     .nav-cta:hover {
-      background: var(--accent-hover);
-    }
-
-    /* Hero Section */
-    .hero {
-      background: linear-gradient(135deg, rgba(24, 32, 42, 0.94), rgba(34, 43, 53, 0.88)),
-                  url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      border-color: var(--text-dark);
+      background: var(--text-dark);
       color: #FFFFFF;
-      padding: 96px 0 84px;
     }
 
-    .hero-badge {
-      display: inline-block;
-      background: rgba(245, 158, 11, 0.16);
-      border: 1px solid rgba(245, 158, 11, 0.45);
-      color: var(--accent);
-      font-size: 0.8rem;
+    /* Dark Atmospheric Structural Hero (Inspired by Reference Centerpiece & Glow) */
+    .hero {
+      position: relative;
+      background-color: var(--bg-obsidian);
+      background-image:
+        radial-gradient(circle at 50% 44%, rgba(212, 150, 83, 0.26) 0%, rgba(181, 121, 56, 0.08) 34%, rgba(15, 18, 22, 0.98) 70%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 48px 48px, 48px 48px;
+      color: #FFFFFF;
+      padding: 76px 0 88px;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .hero-eyebrow {
+      font-size: 0.74rem;
       font-weight: 700;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 20px;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--copper-light);
+      margin-bottom: 28px;
+      display: block;
+    }
+
+    /* 3D Isometric Structural Hardware Emblem (Architectural Cube & Steel Flange) */
+    .structural-centerpiece {
+      width: 220px;
+      height: 220px;
+      margin: 0 auto 28px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .structural-centerpiece::before {
+      content: "";
+      position: absolute;
+      inset: 12px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 28%, rgba(232, 184, 125, 0.35), rgba(24, 29, 36, 0.9) 68%);
+      border: 1px solid rgba(212, 150, 83, 0.35);
+      box-shadow:
+        0 25px 60px rgba(0, 0, 0, 0.75),
+        inset 0 2px 18px rgba(255, 224, 185, 0.25);
+    }
+
+    .structural-centerpiece svg {
+      position: relative;
+      z-index: 2;
+      width: 132px;
+      height: 132px;
+      filter: drop-shadow(0 12px 20px rgba(0, 0, 0, 0.65));
     }
 
     .hero h1 {
-      font-size: clamp(2rem, 4.5vw, 3.25rem);
-      font-weight: 800;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(2.1rem, 4.5vw, 3.35rem);
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
       line-height: 1.15;
-      max-width: 780px;
-      margin-bottom: 20px;
+      max-width: 820px;
+      margin: 0 auto 14px;
+    }
+
+    .hero-subline {
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--copper);
+      margin-bottom: 18px;
     }
 
     .hero p {
-      font-size: 1.1rem;
+      font-size: 1.05rem;
       color: #CBD5E1;
-      max-width: 640px;
-      margin-bottom: 34px;
+      max-width: 600px;
+      margin: 0 auto 36px;
+      font-weight: 400;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
+      justify-content: center;
       gap: 14px;
     }
 
+    /* Warm Copper Primary Button (Matching Reference CTA) */
     .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
-      padding: 14px 26px;
-      border-radius: 8px;
+      gap: 10px;
+      padding: 15px 32px;
+      border-radius: 6px;
       font-weight: 700;
-      font-size: 0.96rem;
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
       text-decoration: none;
       cursor: pointer;
       border: none;
-      transition: transform 0.15s, background 0.2s;
+      transition: all 0.2s ease;
     }
 
-    .btn:active {
-      transform: translateY(1px);
+    .btn-copper {
+      background: linear-gradient(135deg, var(--copper-light), var(--copper));
+      color: #14110E;
+      box-shadow: 0 10px 28px rgba(212, 150, 83, 0.28);
     }
 
-    .btn-primary {
-      background: var(--accent);
-      color: #111827;
+    .btn-copper:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(212, 150, 83, 0.4);
     }
 
-    .btn-primary:hover {
-      background: var(--accent-hover);
-    }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.08);
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.05);
       color: #FFFFFF;
-      border: 1px solid rgba(255, 255, 255, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.2);
     }
 
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.16);
+    .btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.12);
+      border-color: var(--copper-light);
     }
 
-    /* Trust Strip */
+    /* Architectural Metrics / Trust Strip */
     .trust-strip {
-      background: var(--bg-slate);
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      padding: 26px 0;
+      background: #13171D;
+      border-top: 1px solid var(--border-dark);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 30px 0;
       color: #FFFFFF;
     }
 
     .trust-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
+      gap: 24px;
     }
 
     .trust-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .trust-icon {
-      background: rgba(245, 158, 11, 0.15);
-      color: var(--accent);
-      width: 38px;
-      height: 38px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-weight: 800;
-      flex-shrink: 0;
+      border-left: 2px solid var(--copper);
+      padding-left: 16px;
     }
 
     .trust-item strong {
       display: block;
-      font-size: 0.92rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.95rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
       color: #FFFFFF;
+      margin-bottom: 2px;
     }
 
     .trust-item span {
       font-size: 0.82rem;
-      color: #94A3B8;
+      color: var(--text-dim);
     }
 
-    /* Section Headings */
+    /* Section Layout */
     section {
-      padding: 80px 0;
+      padding: 88px 0;
     }
 
     .section-header {
       text-align: center;
       max-width: 640px;
-      margin: 0 auto 48px;
+      margin: 0 auto 54px;
     }
 
     .section-tag {
-      color: var(--accent-hover);
+      color: var(--copper-dark);
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.22em;
       display: block;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
     }
 
     .section-header h2 {
-      font-size: clamp(1.65rem, 3vw, 2.25rem);
-      font-weight: 800;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(1.75rem, 3.2vw, 2.4rem);
+      font-weight: 700;
+      letter-spacing: -0.01em;
       margin-bottom: 12px;
     }
 
     .section-header p {
       color: var(--text-muted);
-      font-size: 1rem;
+      font-size: 0.98rem;
     }
 
-    /* Service Cards */
+    /* Architectural Service Cards */
     .services-section {
       background: var(--bg-light);
     }
 
     .services-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 26px;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 28px;
     }
 
     .service-card {
       background: var(--bg-white);
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-light);
       border-radius: var(--radius);
-      padding: 32px 28px;
-      box-shadow: var(--shadow);
+      padding: 36px 30px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.2s, border-color 0.2s;
+      position: relative;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
     }
 
     .service-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
+      transform: translateY(-5px);
+      border-color: var(--copper);
+      box-shadow: 0 20px 40px -15px rgba(15, 18, 22, 0.1);
     }
 
-    .service-icon {
-      width: 50px;
-      height: 50px;
-      background: #FEF3C7;
-      color: #B45309;
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.5rem;
-      margin-bottom: 20px;
+    .card-number {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      color: var(--copper-dark);
+      margin-bottom: 14px;
+      display: block;
     }
 
     .service-card h3 {
-      font-size: 1.25rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.32rem;
       font-weight: 700;
       margin-bottom: 10px;
     }
 
     .service-card p {
       color: var(--text-muted);
-      font-size: 0.94rem;
-      margin-bottom: 18px;
+      font-size: 0.92rem;
+      margin-bottom: 22px;
     }
 
     .service-list {
       list-style: none;
-      margin-bottom: 24px;
-      border-top: 1px solid var(--border);
-      padding-top: 16px;
+      margin-bottom: 28px;
+      border-top: 1px solid var(--border-light);
+      padding-top: 18px;
     }
 
     .service-list li {
-      font-size: 0.9rem;
-      color: #334155;
-      padding: 5px 0;
+      font-size: 0.89rem;
+      color: #272E38;
+      padding: 6px 0;
       display: flex;
       align-items: center;
-      gap: 8px;
+      gap: 10px;
     }
 
     .service-list li::before {
-      content: "✓";
-      color: var(--whatsapp);
-      font-weight: 800;
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: var(--copper);
+      border-radius: 1px;
+      transform: rotate(45deg);
+      flex-shrink: 0;
     }
 
     .card-link {
-      color: #B45309;
+      color: var(--text-dark);
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-light);
     }
 
     .card-link:hover {
-      text-decoration: underline;
+      color: var(--copper-dark);
     }
 
     /* Brands Strip */
     .brands-bar {
       background: var(--bg-white);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 36px 0;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      padding: 38px 0;
       text-align: center;
     }
 
     .brands-bar p {
-      font-size: 0.8rem;
+      font-size: 0.72rem;
       font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #64748B;
-      margin-bottom: 18px;
+      letter-spacing: 0.24em;
+      color: #788292;
+      margin-bottom: 20px;
     }
 
     .brands-list {
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
-      gap: 28px 44px;
-      font-weight: 800;
-      font-size: 1.1rem;
-      color: #475569;
+      gap: 24px 48px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.08em;
+      color: #374151;
     }
 
     /* Project Gallery */
     .gallery-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 24px;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 26px;
     }
 
     .project-card {
       border-radius: var(--radius);
       overflow: hidden;
-      border: 1px solid var(--border);
+      border: 1px solid var(--border-light);
       background: var(--bg-white);
-      box-shadow: var(--shadow);
+      transition: transform 0.25s ease;
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .project-img-wrap {
+      position: relative;
+      height: 230px;
+      background: var(--bg-charcoal);
+      overflow: hidden;
     }
 
     .project-img {
-      height: 220px;
+      height: 100%;
       width: 100%;
       object-fit: cover;
       display: block;
-      background: #CBD5E1;
-    }
-
-    .project-body {
-      padding: 20px;
+      filter: contrast(1.04);
     }
 
     .project-tag {
-      display: inline-block;
-      font-size: 0.74rem;
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      font-size: 0.7rem;
       font-weight: 700;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
-      background: #F1F5F9;
-      color: #334155;
-      padding: 4px 10px;
-      border-radius: 6px;
-      margin-bottom: 8px;
+      background: rgba(15, 18, 22, 0.85);
+      backdrop-filter: blur(6px);
+      color: var(--copper-light);
+      border: 1px solid rgba(212, 150, 83, 0.35);
+      padding: 5px 11px;
+      border-radius: 4px;
+    }
+
+    .project-body {
+      padding: 24px;
     }
 
     .project-body h3 {
-      font-size: 1.08rem;
-      margin-bottom: 6px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.12rem;
+      margin-bottom: 8px;
     }
 
     .project-body p {
-      font-size: 0.88rem;
+      font-size: 0.89rem;
       color: var(--text-muted);
     }
 
-    /* Quote & Contact Section */
+    /* Quote & Contact Section (Dark Obsidian Theme) */
     .quote-section {
-      background: var(--bg-dark);
+      background-color: var(--bg-obsidian);
+      background-image: radial-gradient(circle at 85% 20%, rgba(212, 150, 83, 0.14), transparent 50%);
       color: #FFFFFF;
     }
 
     .quote-wrapper {
       display: grid;
       grid-template-columns: 1fr 1.2fr;
-      gap: 44px;
+      gap: 48px;
       align-items: start;
     }
 
     .quote-info h2 {
-      font-size: 2rem;
-      font-weight: 800;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 2.1rem;
+      font-weight: 700;
       margin-bottom: 14px;
     }
 
     .quote-info p {
-      color: #CBD5E1;
-      margin-bottom: 28px;
+      color: var(--text-dim);
+      margin-bottom: 30px;
+      font-size: 0.96rem;
     }
 
     .contact-details {
       display: flex;
       flex-direction: column;
-      gap: 16px;
-      margin-bottom: 28px;
+      gap: 14px;
     }
 
     .contact-row {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      padding: 14px 18px;
-      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-dark);
+      padding: 15px 18px;
+      border-radius: 8px;
     }
 
     .contact-row strong {
       display: block;
-      font-size: 0.8rem;
-      color: var(--accent);
+      font-size: 0.72rem;
+      color: var(--copper-light);
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      margin-bottom: 2px;
+      letter-spacing: 0.16em;
+      margin-bottom: 3px;
     }
 
     .contact-row span, .contact-row a {
       color: #FFFFFF;
       text-decoration: none;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
     }
 
     .quote-form-card {
       background: var(--bg-white);
-      color: var(--text-main);
-      padding: 32px;
+      color: var(--text-dark);
+      padding: 36px;
       border-radius: var(--radius);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
     }
 
     .quote-form-card h3 {
-      font-size: 1.3rem;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 1.35rem;
       margin-bottom: 6px;
     }
 
     .quote-form-card > p {
       font-size: 0.88rem;
       color: var(--text-muted);
-      margin-bottom: 20px;
+      margin-bottom: 22px;
     }
 
     .form-group {
@@ -520,25 +606,29 @@
 
     .form-group label {
       display: block;
-      font-size: 0.85rem;
-      font-weight: 600;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
       margin-bottom: 6px;
-      color: #1E293B;
+      color: #272E38;
     }
 
     .form-control {
       width: 100%;
-      padding: 11px 14px;
-      border: 1px solid #CBD5E1;
-      border-radius: 8px;
+      padding: 12px 14px;
+      border: 1px solid #D1D5DB;
+      border-radius: 6px;
       font-family: inherit;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
+      background: #FAFAFA;
     }
 
     .form-control:focus {
       outline: none;
-      border-color: var(--accent);
-      box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.2);
+      background: #FFFFFF;
+      border-color: var(--copper);
+      box-shadow: 0 0 0 3px rgba(212, 150, 83, 0.2);
     }
 
     .checkbox-grid {
@@ -550,18 +640,19 @@
     .check-pill {
       display: flex;
       align-items: center;
-      gap: 8px;
-      border: 1px solid #CBD5E1;
-      padding: 9px 12px;
-      border-radius: 8px;
-      font-size: 0.85rem;
-      font-weight: 500;
+      gap: 9px;
+      border: 1px solid #D1D5DB;
+      padding: 10px 12px;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
       cursor: pointer;
       user-select: none;
+      background: #FAFAFA;
     }
 
     .check-pill input {
-      accent-color: var(--accent-hover);
+      accent-color: var(--copper-dark);
       width: 16px;
       height: 16px;
     }
@@ -570,8 +661,8 @@
       width: 100%;
       background: var(--whatsapp);
       color: #FFFFFF;
-      font-size: 1rem;
-      padding: 15px;
+      font-size: 0.86rem;
+      padding: 16px;
       margin-top: 8px;
     }
 
@@ -581,11 +672,11 @@
 
     /* Footer */
     footer {
-      background: #11171F;
-      color: #94A3B8;
-      padding: 32px 0;
-      font-size: 0.85rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      background: #0A0C0F;
+      color: #8A93A2;
+      padding: 34px 0;
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border-dark);
     }
 
     .footer-inner {
@@ -596,29 +687,40 @@
       gap: 16px;
     }
 
-    /* Sticky Mobile/Desktop WhatsApp Button */
+    /* Sticky WhatsApp Pill */
     .floating-wa {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
-      background: var(--whatsapp);
+      bottom: 24px;
+      right: 24px;
+      background: var(--bg-obsidian);
       color: #FFFFFF;
-      padding: 13px 20px;
+      border: 1px solid rgba(212, 150, 83, 0.5);
+      padding: 12px 20px;
       border-radius: 999px;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
       text-decoration: none;
-      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.4);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
       z-index: 99;
       display: flex;
       align-items: center;
-      gap: 8px;
-      transition: transform 0.2s;
+      gap: 10px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .floating-wa-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #22C55E;
+      box-shadow: 0 0 8px #22C55E;
     }
 
     .floating-wa:hover {
-      transform: scale(1.04);
-      background: var(--whatsapp-hover);
+      transform: translateY(-2px);
+      border-color: var(--copper-light);
     }
 
     @media (max-width: 820px) {
@@ -636,65 +738,86 @@
 </head>
 <body>
 
-  <!-- Header -->
+  <!-- Minimalist Editorial Header -->
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-name">ZIMBERMANNE</span>
-        <span class="brand-sub">Company Limited • Moshi</span>
+        <span class="brand-mark"></span>
+        <span class="brand-name">Zimbermanne</span>
       </a>
       <ul class="nav-links">
-        <li><a href="#services">Services & Supply</a></li>
-        <li><a href="#projects">Recent Work</a></li>
-        <li><a href="#quote">Request Quote</a></li>
+        <li><a href="#services">Supply & Build</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#quote">Quotation</a></li>
       </ul>
-      <a href="#quote" class="nav-cta">Get Fast Quote</a>
+      <a href="#quote" class="nav-cta">Request Quote</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
+  <!-- Structural Obsidian & Copper Hero -->
   <section id="top" class="hero">
     <div class="container">
-      <span class="hero-badge">MOSHI & KILIMANJARO REGION • REGISTERED SUPPLIER</span>
-      <h1>Plumbing Supplies, Building Hardware & Reliable Construction Contracts.</h1>
-      <p>From single-home repairs to full commercial builds and government tenders—get genuine materials, fast site delivery, and experienced workmanship under one roof.</p>
+      <span class="hero-eyebrow">Moshi • Kilimanjaro • Tanzania</span>
+
+      <!-- Isometric Architectural Cube & Pipe Flange Centerpiece -->
+      <div class="structural-centerpiece" aria-hidden="true">
+        <svg viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="copperGrad" x1="20" y1="20" x2="140" y2="140" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#F3CFA0"/>
+              <stop offset="50%" stop-color="#D49653"/>
+              <stop offset="100%" stop-color="#7A4E22"/>
+            </linearGradient>
+            <linearGradient id="steelGrad" x1="80" y1="15" x2="80" y2="145" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+              <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.25"/>
+            </linearGradient>
+          </defs>
+          <!-- Outer Isometric Architectural Hexagon -->
+          <polygon points="80,16 136,48 136,112 80,144 24,112 24,48" stroke="url(#copperGrad)" stroke-width="2.5" fill="rgba(212,150,83,0.06)"/>
+          <!-- Inner Structural Cube Edges -->
+          <polyline points="24,48 80,80 136,48" stroke="url(#steelGrad)" stroke-width="2"/>
+          <line x1="80" y1="80" x2="80" y2="144" stroke="url(#steelGrad)" stroke-width="2"/>
+          <!-- Precision Pipe Flange Ring -->
+          <circle cx="80" cy="80" r="24" stroke="url(#copperGrad)" stroke-width="3" fill="#14181F"/>
+          <circle cx="80" cy="80" r="11" stroke="#E8B87D" stroke-width="1.5"/>
+          <!-- Flange Bolt Points -->
+          <circle cx="80" cy="61" r="2" fill="#F3CFA0"/>
+          <circle cx="80" cy="99" r="2" fill="#F3CFA0"/>
+          <circle cx="61" cy="80" r="2" fill="#F3CFA0"/>
+          <circle cx="99" cy="80" r="2" fill="#F3CFA0"/>
+        </svg>
+      </div>
+
+      <h1>Built to Spec.</h1>
+      <div class="hero-subline">Plumbing • Structural Hardware • Building Contracts</div>
+      <p>Supplying certified construction materials, heavy-duty plumbing systems, and turnkey building execution across Moshi and the Kilimanjaro region.</p>
+
       <div class="hero-actions">
-        <a href="#quote" class="btn btn-primary">Build a WhatsApp Quote</a>
-        <a href="#services" class="btn btn-outline">Explore Materials & Services</a>
+        <a href="#quote" class="btn btn-copper">Build a WhatsApp Quote</a>
+        <a href="#services" class="btn btn-ghost">Explore Specifications</a>
       </div>
     </div>
   </section>
 
-  <!-- Trust Badges Strip -->
+  <!-- Architectural Trust Strip -->
   <div class="trust-strip">
     <div class="container trust-grid">
       <div class="trust-item">
-        <div class="trust-icon">✓</div>
-        <div>
-          <strong>BRELA & TRA Registered</strong>
-          <span>TIN: 202-013-449 • EFD Receipts Issued</span>
-        </div>
+        <strong>BRELA & TRA Registered</strong>
+        <span>TIN: 202-013-449 • EFD Receipts Issued</span>
       </div>
       <div class="trust-item">
-        <div class="trust-icon">🚚</div>
-        <div>
-          <strong>Same-Day Moshi Delivery</strong>
-          <span>Direct dispatch to your construction site</span>
-        </div>
+        <strong>Same-Day Site Dispatch</strong>
+        <span>Direct delivery across Moshi & Hai</span>
       </div>
       <div class="trust-item">
-        <div class="trust-icon">📋</div>
-        <div>
-          <strong>BOQ & Bulk Pricing</strong>
-          <span>Competitive rates for contractors & tenders</span>
-        </div>
+        <strong>BOQ & Tender Supply</strong>
+        <span>Bulk pricing for contractors & NeST bids</span>
       </div>
       <div class="trust-item">
-        <div class="trust-icon">🔧</div>
-        <div>
-          <strong>Supply + Installation</strong>
-          <span>End-to-end plumbing & structural builds</span>
-        </div>
+        <strong>Supply + Installation</strong>
+        <span>Materials and workmanship under one roof</span>
       </div>
     </div>
   </div>
@@ -703,58 +826,58 @@
   <section id="services" class="services-section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">What We Do</span>
-        <h2>Complete Hardware Supply & Contracting</h2>
-        <p>Whether you are stocking a site, upgrading a bathroom, or executing a full building contract, we supply and build to spec.</p>
+        <span class="section-tag">Core Divisions</span>
+        <h2>Hardware Supply & Structural Execution</h2>
+        <p>Engineered for homeowners, site engineers, and institutional procurement teams who need dependable stock and clean workmanship.</p>
       </div>
 
       <div class="services-grid">
-        <!-- Card 1: Plumbing -->
+        <!-- Card 1 -->
         <div class="service-card">
           <div>
-            <div class="service-icon">🚰</div>
-            <h3>Plumbing Supplies & Systems</h3>
-            <p>Durable piping, pressure fittings, and sanitary ware for residential and commercial water systems.</p>
+            <span class="card-number">01 / FLUID SYSTEMS</span>
+            <h3>Plumbing Supplies & Piping</h3>
+            <p>High-pressure piping, industrial valves, water storage, and complete sanitary installations.</p>
             <ul class="service-list">
-              <li>PVC, PPR & HDPE Pipes and Fittings</li>
-              <li>Water Tanks, Booster Pumps & Valves</li>
-              <li>Bathroom Suites, Mixers & Drainage</li>
-              <li>Leak Detection & Full Pipework Installation</li>
+              <li>PVC, PPR & HDPE Pipes and Pressure Fittings</li>
+              <li>Elevated Water Tanks, Booster Pumps & Valves</li>
+              <li>Modern Sanitary Ware, Mixers & Drainage</li>
+              <li>Full Building Rough-In & Leak Diagnostics</li>
             </ul>
           </div>
-          <a href="#quote" class="card-link" onclick="preselectCategory('Plumbing Materials & Fittings')">Request Plumbing Price List →</a>
+          <a href="#quote" class="card-link" onclick="preselectCategory('Plumbing Materials & Fittings')">Request Plumbing Quote →</a>
         </div>
 
-        <!-- Card 2: General Hardware -->
+        <!-- Card 2 -->
         <div class="service-card">
           <div>
-            <div class="service-icon">🏗️</div>
+            <span class="card-number">02 / STRUCTURAL SUPPLY</span>
             <h3>Building & General Hardware</h3>
-            <p>Heavy-duty structural materials, finishing products, and workshop tools ready for immediate pickup or delivery.</p>
+            <p>Primary structural materials, roofing, electrical fittings, and workshop tools stocked for immediate dispatch.</p>
             <ul class="service-list">
               <li>Cement, Reinforcement Steel & Roofing Sheets</li>
-              <li>Paints, Waterproofing & Tile Adhesives</li>
-              <li>Power Tools, Hand Tools & Safety Gear</li>
-              <li>Electrical Conduits, Cables & Switches</li>
+              <li>Architectural Paints, Waterproofing & Adhesives</li>
+              <li>Power Tools, Hand Tools & Site Safety Gear</li>
+              <li>Electrical Conduits, Cables & Distribution Boards</li>
             </ul>
           </div>
           <a href="#quote" class="card-link" onclick="preselectCategory('Bulk Hardware & Cement')">Order Bulk Hardware →</a>
         </div>
 
-        <!-- Card 3: Building Contracts -->
+        <!-- Card 3 -->
         <div class="service-card">
           <div>
-            <div class="service-icon">📐</div>
+            <span class="card-number">03 / TURNKEY WORKS</span>
             <h3>Building & Renovation Contracts</h3>
-            <p>Experienced site supervision and turnkey construction services across Moshi and Kilimanjaro.</p>
+            <p>End-to-end construction management from foundation excavation to final interior finishing.</p>
             <ul class="service-list">
-              <li>New Residential & Commercial Construction</li>
-              <li>Kitchen, Bathroom & Roof Renovations</li>
-              <li>Septic Tanks, Soak Pits & Civil Works</li>
-              <li>Institutional & NeST Tender Supply Execution</li>
+              <li>Residential Homes & Commercial Structures</li>
+              <li>Kitchen, Bathroom & Structural Renovations</li>
+              <li>Septic Tanks, Soak Pits & Civil Drainage</li>
+              <li>Institutional & Public Tender Execution</li>
             </ul>
           </div>
-          <a href="#quote" class="card-link" onclick="preselectCategory('Building / Renovation Contract')">Book a Site Visit →</a>
+          <a href="#quote" class="card-link" onclick="preselectCategory('Building / Renovation Contract')">Schedule Site Visit →</a>
         </div>
       </div>
     </div>
@@ -763,13 +886,13 @@
   <!-- Brands Bar -->
   <div class="brands-bar">
     <div class="container">
-      <p>Trusted Brands & Standards We Supply</p>
+      <p>Certified Brands & Standards Supplied</p>
       <div class="brands-list">
         <span>SIMBA CEMENT</span>
         <span>PLASCO PIPES</span>
         <span>ALAF ROOFING</span>
         <span>SIMTANK</span>
-        <span>BOSCH TOOLS</span>
+        <span>BOSCH</span>
         <span>MAKITA</span>
       </div>
     </div>
@@ -779,36 +902,42 @@
   <section id="projects">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">Proof of Work</span>
-        <h2>Recent Supplies & Completed Projects</h2>
-        <p>Replace these sample placeholders with real photos from your Moshi store yard and completed client sites.</p>
+        <span class="section-tag">Field Record</span>
+        <h2>Recent Supplies & Completed Works</h2>
+        <p>Swap these sample images with photos from your Moshi store shelves, stocked pipe yard, and completed builds.</p>
       </div>
 
       <div class="gallery-grid">
         <div class="project-card">
-          <img class="project-img" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Commercial Plumbing Installation">
+          <div class="project-img-wrap">
+            <span class="project-tag">Plumbing Systems</span>
+            <img class="project-img" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Commercial Plumbing Installation">
+          </div>
           <div class="project-body">
-            <span class="project-tag">Plumbing Installation</span>
-            <h3>Elevated Water Tank & Booster System</h3>
-            <p>Complete PPR piping, pressure pump setup, and 5,000L tank installation for a residential apartment block in Moshi.</p>
+            <h3>Pressurized Water & Tank System</h3>
+            <p>Full PPR manifold piping, booster pump integration, and 5,000L elevated tank installation in Moshi Urban.</p>
           </div>
         </div>
 
         <div class="project-card">
-          <img class="project-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Residential Building Construction">
-          <div class="project-body">
+          <div class="project-img-wrap">
             <span class="project-tag">Building Contract</span>
-            <h3>3-Bedroom Residential Build — Machame Road</h3>
-            <p>Full foundation-to-roof construction including structural concrete, roofing, plumbing rough-in, and interior tiling.</p>
+            <img class="project-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Residential Building Construction">
+          </div>
+          <div class="project-body">
+            <h3>3-Bedroom Residence — Machame Road</h3>
+            <p>Turnkey structural build including foundation concrete, steel roofing, internal plumbing, and finishing.</p>
           </div>
         </div>
 
         <div class="project-card">
-          <img class="project-img" src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="Hardware Supply Delivery">
+          <div class="project-img-wrap">
+            <span class="project-tag">Bulk Procurement</span>
+            <img class="project-img" src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="Hardware Supply Delivery">
+          </div>
           <div class="project-body">
-            <span class="project-tag">Bulk Material Supply</span>
             <h3>Institutional Hardware & Tool Supply</h3>
-            <p>Scheduled bulk delivery of plumbing fittings, hand tools, and finishing materials for regional training facilities.</p>
+            <p>Scheduled bulk delivery of plumbing fittings, hand tools, and finishing hardware for regional facilities.</p>
           </div>
         </div>
       </div>
@@ -819,9 +948,9 @@
   <section id="quote" class="quote-section">
     <div class="container quote-wrapper">
       <div class="quote-info">
-        <span class="section-tag" style="color: var(--accent);">Fast Response</span>
-        <h2>Request a Price Quote or Site Visit</h2>
-        <p>Select what you need in the form, and our team will receive an organized summary directly on WhatsApp with pricing and availability.</p>
+        <span class="section-tag" style="color: var(--copper-light);">Direct Desk</span>
+        <h2>Request a Quotation or Site Visit</h2>
+        <p>Select your categories and list your materials. Your inquiry formats automatically into a clean WhatsApp message for rapid pricing.</p>
 
         <div class="contact-details">
           <div class="contact-row">
@@ -829,27 +958,27 @@
             <span>Moshi Urban, Kilimanjaro Region, Tanzania</span>
           </div>
           <div class="contact-row">
-            <strong>Direct Phone & WhatsApp</strong>
-            <a href="tel:+255768747198">+255 768 747 198</a>
+            <strong>Direct Line & WhatsApp</strong>
+            <a href="tel:+255620563248">+255 620 563 248</a>
           </div>
           <div class="contact-row">
             <strong>Official Email</strong>
             <a href="mailto:zimbermanneltd@gmail.com">zimbermanneltd@gmail.com</a>
           </div>
           <div class="contact-row">
-            <strong>Business Hours</strong>
-            <span>Mon – Sat: 7:30 AM – 6:00 PM</span>
+            <strong>Operating Hours</strong>
+            <span>Monday – Saturday: 7:30 AM – 6:00 PM</span>
           </div>
         </div>
       </div>
 
       <div class="quote-form-card">
-        <h3>Instant WhatsApp Quote Builder</h3>
-        <p>Fill in your requirements below to generate a pre-formatted WhatsApp inquiry.</p>
+        <h3>WhatsApp Material & Project Builder</h3>
+        <p>Complete the fields below to send an itemized quote request.</p>
 
         <form id="waQuoteForm" onsubmit="sendWhatsAppQuote(event)">
           <div class="form-group">
-            <label for="clientName">Your Name or Company</label>
+            <label for="clientName">Name or Company</label>
             <input type="text" id="clientName" class="form-control" placeholder="e.g., Eng. John Mushi / Kilimanjaro Builders" required />
           </div>
 
@@ -859,7 +988,7 @@
           </div>
 
           <div class="form-group">
-            <label>What do you need? (Select all that apply)</label>
+            <label>Division (Select all that apply)</label>
             <div class="checkbox-grid">
               <label class="check-pill">
                 <input type="checkbox" name="category" value="Plumbing Materials & Fittings" />
@@ -881,12 +1010,12 @@
           </div>
 
           <div class="form-group">
-            <label for="itemDetails">Material List or Project Details</label>
-            <textarea id="itemDetails" rows="4" class="form-control" placeholder="List items, pipe sizes, quantities, or describe the renovation/build..." required></textarea>
+            <label for="itemDetails">Material List or Project Scope</label>
+            <textarea id="itemDetails" rows="4" class="form-control" placeholder="e.g., 50m of 1-inch PPR pipe, 20 bags Simba Cement, or quotation for a 3-bedroom house..." required></textarea>
           </div>
 
           <button type="submit" class="btn btn-whatsapp">
-            Send Quote Request via WhatsApp →
+            Send Quote Request on WhatsApp →
           </button>
         </form>
       </div>
@@ -897,21 +1026,21 @@
   <footer>
     <div class="container footer-inner">
       <div>
-        <strong style="color: #FFFFFF;">ZIMBERMANNE COMPANY LIMITED</strong> — Moshi, Kilimanjaro, Tanzania
+        <strong style="color: #FFFFFF; letter-spacing: 0.08em;">ZIMBERMANNE COMPANY LIMITED</strong> — Moshi, Kilimanjaro
       </div>
       <div>
-        TIN: 202-013-449 • All Rights Reserved © 2026
+        TIN: 202-013-449 • © 2026 All Rights Reserved
       </div>
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Button -->
-  <a href="https://wa.me/255768747198?text=Hello%20Zimbermanne%20Company%20Limited,%20I%20would%20like%20to%20inquire%20about%20materials%20or%20a%20project." target="_blank" rel="noopener" class="floating-wa">
-    💬 Chat on WhatsApp
+  <!-- Floating WhatsApp Pill -->
+  <a href="https://wa.me/255620563248?text=Hello%20Zimbermanne%20Company%20Limited,%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener" class="floating-wa">
+    <span class="floating-wa-dot"></span>
+    WhatsApp Desk
   </a>
 
   <script>
-    // Pre-select category when user clicks a service card link
     function preselectCategory(categoryName) {
       const checkboxes = document.querySelectorAll('input[name="category"]');
       checkboxes.forEach(cb => {
@@ -921,11 +1050,10 @@
       });
     }
 
-    // Format form fields into a clean WhatsApp message
     function sendWhatsAppQuote(event) {
       event.preventDefault();
 
-      const phone = "255768747198";
+      const phone = "255620563248";
       const name = document.getElementById("clientName").value.trim();
       const location = document.getElementById("siteLocation").value.trim();
       const details = document.getElementById("itemDetails").value.trim();
@@ -939,7 +1067,7 @@
         : "General Inquiry";
 
       const message =
-        `*NEW QUOTE REQUEST — ZIMBERMANNE WEBSITE*\n\n` +
+        `*NEW QUOTE REQUEST — ZIMBERMANNE COMPANY LIMITED*\n\n` +
         `*Client:* ${name}\n` +
         `*Location:* ${location}\n` +
         `*Category:* ${categoryText}\n\n` +
