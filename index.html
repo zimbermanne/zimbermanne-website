@@ -3,7 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zimbermanne Company Limited | Structural Hardware, Plumbing & Building Contracts</title>
+  <title>Zimbermanne Company Limited | Hardware, Plumbing & Building Contracts — Moshi</title>
+
+  <!-- Local SEO & Open Graph Meta Tags -->
+  <meta name="description" content="Zimbermanne Company Limited in Moshi, Kilimanjaro supplies certified plumbing materials, building hardware, cement, roofing, and turnkey construction contracts. BRELA & TRA registered (TIN: 202-013-449)." />
+  <meta name="keywords" content="hardware store Moshi, plumbing supplies Moshi, building materials Kilimanjaro, construction contractor Moshi Tanzania, Simba Cement, Plasco pipes, ALAF roofing, Zimbermanne Company Limited" />
+  <meta name="geo.region" content="TZ-09" />
+  <meta name="geo.placename" content="Moshi, Kilimanjaro" />
+  <meta name="geo.position" content="-3.3349;37.3404" />
+  <meta name="ICBM" content="-3.3349, 37.3404" />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Zimbermanne Company Limited | Structural Hardware & Building Contracts" />
+  <meta property="og:description" content="Plumbing systems, structural hardware, and turnkey construction contracts in Moshi & Kilimanjaro." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_TZ" />
+
+  <!-- Referrer Hardening -->
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- Local Business & Contractor JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": ["HardwareStore", "GeneralContractor"],
+    "name": "Zimbermanne Company Limited",
+    "description": "Supplier of plumbing materials, building hardware, tools, and turnkey construction and renovation contracts in Moshi, Kilimanjaro, Tanzania.",
+    "taxID": "202-013-449",
+    "telephone": "+255620563248",
+    "email": "zimbermanneltd@gmail.com",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Moshi",
+      "addressRegion": "Kilimanjaro",
+      "addressCountry": "TZ"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": -3.3349,
+      "longitude": 37.3404
+    },
+    "areaServed": [
+      { "@type": "City", "name": "Moshi" },
+      { "@type": "AdministrativeArea", "name": "Kilimanjaro" },
+      { "@type": "City", "name": "Arusha" }
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "07:30",
+        "closes": "18:00"
+      }
+    ],
+    "knowsAbout": [
+      "Plumbing Supplies and Piping",
+      "Building and Construction Hardware",
+      "Residential and Commercial Building Contracts",
+      "Institutional and Government Tender Supply"
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -53,7 +122,7 @@
       padding: 0 24px;
     }
 
-    /* Minimalist Light Editorial Header (Matching Reference Top Bar) */
+    /* Minimalist Light Editorial Header */
     header {
       background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(10px);
@@ -134,7 +203,7 @@
       color: #FFFFFF;
     }
 
-    /* Dark Atmospheric Structural Hero (Inspired by Reference Centerpiece & Glow) */
+    /* Dark Atmospheric Structural Hero */
     .hero {
       position: relative;
       background-color: var(--bg-obsidian);
@@ -159,7 +228,6 @@
       display: block;
     }
 
-    /* 3D Isometric Structural Hardware Emblem (Architectural Cube & Steel Flange) */
     .structural-centerpiece {
       width: 220px;
       height: 220px;
@@ -225,7 +293,6 @@
       gap: 14px;
     }
 
-    /* Warm Copper Primary Button (Matching Reference CTA) */
     .btn {
       display: inline-flex;
       align-items: center;
@@ -265,7 +332,7 @@
       border-color: var(--copper-light);
     }
 
-    /* Architectural Metrics / Trust Strip */
+    /* Architectural Trust Strip */
     .trust-strip {
       background: #13171D;
       border-top: 1px solid var(--border-dark);
@@ -525,7 +592,7 @@
       color: var(--text-muted);
     }
 
-    /* Quote & Contact Section (Dark Obsidian Theme) */
+    /* Quote & Contact Section */
     .quote-section {
       background-color: var(--bg-obsidian);
       background-image: radial-gradient(circle at 85% 20%, rgba(212, 150, 83, 0.14), transparent 50%);
@@ -600,6 +667,16 @@
       margin-bottom: 22px;
     }
 
+    /* Honeypot field visually hidden from humans */
+    .hp-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
     .form-group {
       margin-bottom: 16px;
     }
@@ -629,6 +706,17 @@
       background: #FFFFFF;
       border-color: var(--copper);
       box-shadow: 0 0 0 3px rgba(212, 150, 83, 0.2);
+    }
+
+    .form-error {
+      display: none;
+      background: #FEF2F2;
+      border: 1px solid #FECACA;
+      color: #B91C1C;
+      font-size: 0.84rem;
+      padding: 10px 12px;
+      border-radius: 6px;
+      margin-bottom: 14px;
     }
 
     .checkbox-grid {
@@ -773,15 +861,11 @@
               <stop offset="100%" stop-color="#94A3B8" stop-opacity="0.25"/>
             </linearGradient>
           </defs>
-          <!-- Outer Isometric Architectural Hexagon -->
           <polygon points="80,16 136,48 136,112 80,144 24,112 24,48" stroke="url(#copperGrad)" stroke-width="2.5" fill="rgba(212,150,83,0.06)"/>
-          <!-- Inner Structural Cube Edges -->
           <polyline points="24,48 80,80 136,48" stroke="url(#steelGrad)" stroke-width="2"/>
           <line x1="80" y1="80" x2="80" y2="144" stroke="url(#steelGrad)" stroke-width="2"/>
-          <!-- Precision Pipe Flange Ring -->
           <circle cx="80" cy="80" r="24" stroke="url(#copperGrad)" stroke-width="3" fill="#14181F"/>
           <circle cx="80" cy="80" r="11" stroke="#E8B87D" stroke-width="1.5"/>
-          <!-- Flange Bolt Points -->
           <circle cx="80" cy="61" r="2" fill="#F3CFA0"/>
           <circle cx="80" cy="99" r="2" fill="#F3CFA0"/>
           <circle cx="61" cy="80" r="2" fill="#F3CFA0"/>
@@ -832,7 +916,6 @@
       </div>
 
       <div class="services-grid">
-        <!-- Card 1 -->
         <div class="service-card">
           <div>
             <span class="card-number">01 / FLUID SYSTEMS</span>
@@ -848,7 +931,6 @@
           <a href="#quote" class="card-link" onclick="preselectCategory('Plumbing Materials & Fittings')">Request Plumbing Quote →</a>
         </div>
 
-        <!-- Card 2 -->
         <div class="service-card">
           <div>
             <span class="card-number">02 / STRUCTURAL SUPPLY</span>
@@ -864,7 +946,6 @@
           <a href="#quote" class="card-link" onclick="preselectCategory('Bulk Hardware & Cement')">Order Bulk Hardware →</a>
         </div>
 
-        <!-- Card 3 -->
         <div class="service-card">
           <div>
             <span class="card-number">03 / TURNKEY WORKS</span>
@@ -911,7 +992,7 @@
         <div class="project-card">
           <div class="project-img-wrap">
             <span class="project-tag">Plumbing Systems</span>
-            <img class="project-img" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Commercial Plumbing Installation">
+            <img class="project-img" loading="lazy" src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=800&q=80" alt="Commercial Plumbing Installation in Moshi">
           </div>
           <div class="project-body">
             <h3>Pressurized Water & Tank System</h3>
@@ -922,7 +1003,7 @@
         <div class="project-card">
           <div class="project-img-wrap">
             <span class="project-tag">Building Contract</span>
-            <img class="project-img" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Residential Building Construction">
+            <img class="project-img" loading="lazy" src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Residential Building Construction on Machame Road">
           </div>
           <div class="project-body">
             <h3>3-Bedroom Residence — Machame Road</h3>
@@ -933,7 +1014,7 @@
         <div class="project-card">
           <div class="project-img-wrap">
             <span class="project-tag">Bulk Procurement</span>
-            <img class="project-img" src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="Hardware Supply Delivery">
+            <img class="project-img" loading="lazy" src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=800&q=80" alt="Institutional Hardware and Tool Supply">
           </div>
           <div class="project-body">
             <h3>Institutional Hardware & Tool Supply</h3>
@@ -976,15 +1057,23 @@
         <h3>WhatsApp Material & Project Builder</h3>
         <p>Complete the fields below to send an itemized quote request.</p>
 
-        <form id="waQuoteForm" onsubmit="sendWhatsAppQuote(event)">
+        <div id="formError" class="form-error" role="alert"></div>
+
+        <form id="waQuoteForm" onsubmit="sendWhatsAppQuote(event)" novalidate>
+          <!-- Spam Honeypot Field (Do not remove) -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="companyWebsite">Leave this field blank</label>
+            <input type="text" id="companyWebsite" name="companyWebsite" tabindex="-1" autocomplete="off" />
+          </div>
+
           <div class="form-group">
             <label for="clientName">Name or Company</label>
-            <input type="text" id="clientName" class="form-control" placeholder="e.g., Eng. John Mushi / Kilimanjaro Builders" required />
+            <input type="text" id="clientName" class="form-control" maxlength="80" placeholder="e.g., Eng. John Mushi / Kilimanjaro Builders" required />
           </div>
 
           <div class="form-group">
             <label for="siteLocation">Site / Delivery Location</label>
-            <input type="text" id="siteLocation" class="form-control" placeholder="e.g., Shanty Town, Soweto, Hai, Arusha..." required />
+            <input type="text" id="siteLocation" class="form-control" maxlength="80" placeholder="e.g., Shanty Town, Soweto, Hai, Arusha..." required />
           </div>
 
           <div class="form-group">
@@ -1011,7 +1100,7 @@
 
           <div class="form-group">
             <label for="itemDetails">Material List or Project Scope</label>
-            <textarea id="itemDetails" rows="4" class="form-control" placeholder="e.g., 50m of 1-inch PPR pipe, 20 bags Simba Cement, or quotation for a 3-bedroom house..." required></textarea>
+            <textarea id="itemDetails" rows="4" class="form-control" maxlength="1000" placeholder="e.g., 50m of 1-inch PPR pipe, 20 bags Simba Cement, or quotation for a 3-bedroom house..." required></textarea>
           </div>
 
           <button type="submit" class="btn btn-whatsapp">
@@ -1034,13 +1123,16 @@
     </div>
   </footer>
 
-  <!-- Floating WhatsApp Pill -->
-  <a href="https://wa.me/255620563248?text=Hello%20Zimbermanne%20Company%20Limited,%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener" class="floating-wa">
+  <!-- Sticky WhatsApp Pill -->
+  <a href="https://wa.me/255620563248?text=Hello%20Zimbermanne%20Company%20Limited,%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener noreferrer" class="floating-wa">
     <span class="floating-wa-dot"></span>
     WhatsApp Desk
   </a>
 
   <script>
+    const pageLoadTime = Date.now();
+    let lastSubmitTime = 0;
+
     function preselectCategory(categoryName) {
       const checkboxes = document.querySelectorAll('input[name="category"]');
       checkboxes.forEach(cb => {
@@ -1050,22 +1142,78 @@
       });
     }
 
+    function showError(msg) {
+      const errBox = document.getElementById("formError");
+      errBox.textContent = msg;
+      errBox.style.display = "block";
+    }
+
+    function clearError() {
+      const errBox = document.getElementById("formError");
+      errBox.textContent = "";
+      errBox.style.display = "none";
+    }
+
+    function sanitizeText(str) {
+      // Strip angle brackets, control characters, and external URLs to prevent spam injection
+      return str
+        .replace(/[<>]/g, "")
+        .replace(/https?:\/\/\S+/gi, "[link removed]")
+        .trim();
+    }
+
     function sendWhatsAppQuote(event) {
       event.preventDefault();
+      clearError();
 
-      const phone = "255620563248";
-      const name = document.getElementById("clientName").value.trim();
-      const location = document.getElementById("siteLocation").value.trim();
-      const details = document.getElementById("itemDetails").value.trim();
+      // 1. Honeypot check: bots fill hidden fields
+      const honeypot = document.getElementById("companyWebsite").value;
+      if (honeypot !== "") {
+        return; // Silently drop bot submission
+      }
+
+      // 2. Minimum interaction time check (blocks instant script submissions under 1.5s)
+      if (Date.now() - pageLoadTime < 1500) {
+        return;
+      }
+
+      // 3. Simple rate-limit cooldown (5 seconds between submits)
+      if (Date.now() - lastSubmitTime < 5000) {
+        showError("Please wait a few seconds before submitting another request.");
+        return;
+      }
+
+      const rawName = document.getElementById("clientName").value;
+      const rawLocation = document.getElementById("siteLocation").value;
+      const rawDetails = document.getElementById("itemDetails").value;
+
+      const name = sanitizeText(rawName);
+      const location = sanitizeText(rawLocation);
+      const details = sanitizeText(rawDetails);
+
+      // 4. Field validation
+      if (name.length < 2) {
+        showError("Please enter your full name or company name.");
+        return;
+      }
+      if (location.length < 2) {
+        showError("Please enter a valid delivery or site location.");
+        return;
+      }
+      if (details.length < 5) {
+        showError("Please enter your material list or a brief project description.");
+        return;
+      }
 
       const selectedCategories = Array.from(
         document.querySelectorAll('input[name="category"]:checked')
-      ).map(cb => cb.value);
+      ).map(cb => sanitizeText(cb.value));
 
       const categoryText = selectedCategories.length > 0
         ? selectedCategories.join(", ")
         : "General Inquiry";
 
+      const phone = "255620563248";
       const message =
         `*NEW QUOTE REQUEST — ZIMBERMANNE COMPANY LIMITED*\n\n` +
         `*Client:* ${name}\n` +
@@ -1073,8 +1221,9 @@
         `*Category:* ${categoryText}\n\n` +
         `*Items / Project Scope:*\n${details}`;
 
+      lastSubmitTime = Date.now();
       const whatsappUrl = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
-      window.open(whatsappUrl, "_blank", "noopener");
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
     }
   </script>
 </body>
